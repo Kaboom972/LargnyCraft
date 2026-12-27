@@ -1,7 +1,6 @@
-# LargnyCraft
+# LargnyCraft 1.00
 
-Application web de Willem Leopold.
+★ Créé par Kaboom972 ★
+© 2026 Kaboom972 — Tous droits réservés.
 
-Politique de confidentialité : privacy.html
 
-© 2026 Willem Leopold. Tous droits réservés. Voir LICENSE.
